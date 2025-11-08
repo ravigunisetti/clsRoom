@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    import {Link} from "react-router-dom";
+
+const HomePage =()=>{
+    return(
+        <div>
+            <nav>
+                <div>
+                    <img src="kllogo.jpg" alt="kllogo"/>
+                    <h1>Product management system</h1>
+                </div>
+                <div>
+                    <Link to="/signin">SignIn</Link>
+                    <Link to="/signup">SignUp</Link>
+                    <Link to="/aboutus">AboutUs</Link>
+                </div>
+            </nav>
+            <div>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Corporis recusandae quisquam iusto repudiandae ex, quos nesciunt tempora eos ab ut reprehenderit deserunt maiores animi, a optio unde rerum, praesentium enim!</p>
+            </div>
+        </div>
+    )
+
+}
+export default HomePage; // it is mandatory
+        
+    </script>
+
+
+</body>

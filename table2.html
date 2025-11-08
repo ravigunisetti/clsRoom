@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nested Tables</title>
+    <style>
+        table {
+            border-collapse: collapse;
+        }
+        .outer {
+            border: 4px solid green;
+        }
+        .inner {
+            border: 2px solid blue;
+        }
+        td {
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <table class="outer">
+        <tr>
+            <td rowspan="3">Table 1</td>
+            <td>Table 1</td>
+        </tr>
+        <tr>
+            <td>
+                <table class="inner">
+                    <tr>
+                        <td>Table 2</td>
+                        <td>Table 2</td>
+                    </tr>
+                    <tr>
+                        <td>Table 2</td>
+                        <td>Table 2</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <table>
+                    <tr>
+                        <td style="border: 2px solid green;">Table 1</td>
+                        <td style="border: 2px solid green;">Table 1</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
